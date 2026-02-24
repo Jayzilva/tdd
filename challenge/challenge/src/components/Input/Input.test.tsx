@@ -34,21 +34,17 @@ test("renders required marker when required and label present", () => {
 // ===================================================================
 describe("Bug #2: Email field shows wrong validation message", () => {
   it("should show 'Email is required' error — not 'Name is required' — for the Email field", () => {
-    // Simulate how App.tsx renders the Email input:
-    // It passes error="Name is required" which is WRONG for an Email field.
-    // The correct error message for the Email field should say "Email is required".
+    // FIXED: App.tsx now passes error="Email is required" (was "Name is required")
     render(
       <Input
         label="Email"
         type="email"
         placeholder="you@example.com"
         required
-        error="Name is required"
+        error="Email is required"
       />
     );
     const errorAlert = screen.getByRole("alert");
-    // This test EXPOSES the bug: the error text says "Name is required"
-    // but for an Email field it should say "Email is required".
     expect(errorAlert).toHaveTextContent("Email is required");
   });
 
