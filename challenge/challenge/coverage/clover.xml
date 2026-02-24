@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1771926885939" clover="3.2.0">
+  <project timestamp="1771926885939" name="All files">
+    <metrics statements="72" coveredstatements="68" conditionals="77" coveredconditionals="70" methods="27" coveredmethods="26" elements="176" coveredelements="164" complexity="0" loc="72" ncloc="72" packages="8" files="8" classes="8"/>
+    <package name="Alert">
+      <metrics statements="8" coveredstatements="8" conditionals="5" coveredconditionals="5" methods="2" coveredmethods="2"/>
+      <file name="Alert.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Alert\Alert.tsx">
+        <metrics statements="8" coveredstatements="8" conditionals="5" coveredconditionals="5" methods="2" coveredmethods="2"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="16" count="5" type="stmt"/>
+        <line num="18" count="5" type="cond" truecount="1" falsecount="0"/>
+        <line num="20" count="3" type="stmt"/>
+        <line num="21" count="2" type="stmt"/>
+        <line num="22" count="2" type="stmt"/>
+        <line num="25" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="Button">
+      <metrics statements="2" coveredstatements="2" conditionals="8" coveredconditionals="8" methods="1" coveredmethods="1"/>
+      <file name="Button.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Button\Button.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="8" coveredconditionals="8" methods="1" coveredmethods="1"/>
+        <line num="12" count="1" type="stmt"/>
+        <line num="20" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="Card">
+      <metrics statements="2" coveredstatements="2" conditionals="9" coveredconditionals="8" methods="1" coveredmethods="1"/>
+      <file name="Card.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Card\Card.tsx">
+        <metrics statements="2" coveredstatements="2" conditionals="9" coveredconditionals="8" methods="1" coveredmethods="1"/>
+        <line num="11" count="1" type="stmt"/>
+        <line num="18" count="3" type="stmt"/>
+      </file>
+    </package>
+    <package name="Dropdown">
+      <metrics statements="24" coveredstatements="23" conditionals="18" coveredconditionals="16" methods="10" coveredmethods="10"/>
+      <file name="Dropdown.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Dropdown\Dropdown.tsx">
+        <metrics statements="24" coveredstatements="23" conditionals="18" coveredconditionals="16" methods="10" coveredmethods="10"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="16" count="1" type="stmt"/>
+        <line num="23" count="7" type="stmt"/>
+        <line num="24" count="7" type="stmt"/>
+        <line num="26" count="10" type="stmt"/>
+        <line num="28" count="7" type="stmt"/>
+        <line num="29" count="3" type="stmt"/>
+        <line num="30" count="2" type="cond" truecount="2" falsecount="1"/>
+        <line num="31" count="0" type="stmt"/>
+        <line num="35" count="3" type="stmt"/>
+        <line num="36" count="3" type="stmt"/>
+        <line num="39" count="7" type="stmt"/>
+        <line num="40" count="1" type="stmt"/>
+        <line num="41" count="1" type="stmt"/>
+        <line num="44" count="7" type="stmt"/>
+        <line num="45" count="2" type="cond" truecount="3" falsecount="0"/>
+        <line num="46" count="1" type="stmt"/>
+        <line num="47" count="1" type="stmt"/>
+        <line num="49" count="2" type="cond" truecount="1" falsecount="0"/>
+        <line num="50" count="1" type="stmt"/>
+        <line num="54" count="7" type="stmt"/>
+        <line num="59" count="1" type="stmt"/>
+        <line num="71" count="3" type="stmt"/>
+        <line num="74" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="Input">
+      <metrics statements="3" coveredstatements="3" conditionals="14" coveredconditionals="14" methods="1" coveredmethods="1"/>
+      <file name="Input.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Input\Input.tsx">
+        <metrics statements="3" coveredstatements="3" conditionals="14" coveredconditionals="14" methods="1" coveredmethods="1"/>
+        <line num="15" count="1" type="stmt"/>
+        <line num="26" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="28" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="Modal">
+      <metrics statements="13" coveredstatements="13" conditionals="5" coveredconditionals="4" methods="5" coveredmethods="5"/>
+      <file name="Modal.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Modal\Modal.tsx">
+        <metrics statements="13" coveredstatements="13" conditionals="5" coveredconditionals="4" methods="5" coveredmethods="5"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="11" count="4" type="stmt"/>
+        <line num="13" count="4" type="stmt"/>
+        <line num="14" count="4" type="stmt"/>
+        <line num="15" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="18" count="4" type="cond" truecount="1" falsecount="0"/>
+        <line num="19" count="4" type="stmt"/>
+        <line num="20" count="4" type="stmt"/>
+        <line num="23" count="4" type="stmt"/>
+        <line num="26" count="4" type="cond" truecount="0" falsecount="1"/>
+        <line num="28" count="4" type="stmt"/>
+        <line num="37" count="1" type="stmt"/>
+      </file>
+    </package>
+    <package name="Tabs">
+      <metrics statements="9" coveredstatements="9" conditionals="3" coveredconditionals="3" methods="4" coveredmethods="4"/>
+      <file name="Tabs.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Tabs\Tabs.tsx">
+        <metrics statements="9" coveredstatements="9" conditionals="3" coveredconditionals="3" methods="4" coveredmethods="4"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="14" count="1" type="cond" truecount="1" falsecount="0"/>
+        <line num="15" count="6" type="stmt"/>
+        <line num="17" count="6" type="stmt"/>
+        <line num="18" count="2" type="stmt"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="22" count="6" type="stmt"/>
+        <line num="26" count="12" type="stmt"/>
+        <line num="29" count="2" type="stmt"/>
+      </file>
+    </package>
+    <package name="Toggle">
+      <metrics statements="11" coveredstatements="8" conditionals="15" coveredconditionals="12" methods="3" coveredmethods="2"/>
+      <file name="Toggle.tsx" path="D:\rbtp\tdd\challenge\challenge\src\components\Toggle\Toggle.tsx">
+        <metrics statements="11" coveredstatements="8" conditionals="15" coveredconditionals="12" methods="3" coveredmethods="2"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="10" count="1" type="stmt"/>
+        <line num="16" count="4" type="stmt"/>
+        <line num="18" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="20" count="4" type="stmt"/>
+        <line num="21" count="2" type="cond" truecount="1" falsecount="0"/>
+        <line num="22" count="1" type="stmt"/>
+        <line num="25" count="4" type="stmt"/>
+        <line num="31" count="0" type="cond" truecount="0" falsecount="3"/>
+        <line num="32" count="0" type="stmt"/>
+        <line num="33" count="0" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
